@@ -1,0 +1,22 @@
+h1{
+    text-align: center;
+}
+
+h2{
+    text-align: center;
+}
+
+p {
+    font-style: unset;
+    text-align: center;
+}
+
+img {
+    display: block; 
+    margin: 0 auto ;
+    width: 150px;
+}
+
+body{
+    background-image: url("https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExdzRzemkxbncydm9hYmgzamtlZzEzeHJhdGlxeGR1ejJ1ZjBoaTZyMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/SUFFHpZ5X4FZeK0HL0/giphy.gif");
+}
